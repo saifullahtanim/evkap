@@ -1,0 +1,17 @@
+{
+  "name": "EVkap Community Mobility",
+  "short_name": "EVkap",
+  "description": "Community EV rides, fleet operations and safer commutes.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f9f6",
+  "theme_color": "#f7f9f6",
+  "icons": [
+    {
+      "src": "/title.png",
+      "sizes": "555x401",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
