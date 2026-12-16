@@ -6,7 +6,7 @@
 
 **EVkap** is a zone-based electric vehicle (EV) ride-booking Progressive Web App (PWA) designed specifically for residential communities and university campuses across Bangladesh. This repository contains the interactive operational dashboard and the Supabase backend foundation.
 
-🌐 **Live Deployment:** [https://evkap-91g9.vercel.app/](https://evkap-91g9.vercel.app/)
+🌐 **Live Deployment:** [https://evkapdemo.vercel.app/](https://evkapdemo.vercel.app/)
 
 ---
 
